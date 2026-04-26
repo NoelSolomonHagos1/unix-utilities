@@ -12,7 +12,7 @@ int main(int argc, char *argv[]) {
             FILE *fp = fopen(argv[i], "r");
 
             if (fp == NULL) {
-                fprintf(stderr, "my-cat: cannot open file");
+                fprintf(stderr, "my-cat: cannot open file\n");
                 exit(1);
             }
 
